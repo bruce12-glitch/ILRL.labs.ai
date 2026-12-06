@@ -3,7 +3,7 @@ export const LAB = {
   fullName: "Inference in Loops and Recurrence Learning Labs",
   email: "inba.research.ilrl.labs@gmail.com",
   url: "https://bruce12-glitch.github.io/ILRL-Labs/",
-  about: "We work on LLM inference, ML systems, and computer science algorithms. Our research looks at how language models use memory, process long contexts, and reuse computation.",
+  about: "We explore the intersection of artificial intelligence, cognitive science, and philosophy of mind. Our research investigates how intelligent systems think, reason, and interact across minds and agents.",
 };
 
 export const PAPERS = [
@@ -37,7 +37,7 @@ export const PEOPLE = [
   {
     name: "Inbasekaran S",
     role: "Founder & Researcher",
-    focus: "LLM inference and ML systems",
+    focus: "Cognitive AI, multi-agent systems, and psychology of AI",
     education: "",
     educationSource: "",
     photo: "people/inba.jpg",
@@ -62,39 +62,27 @@ export const PEOPLE = [
 
 export const INTERESTS = [
   {
-    id: "compression",
-    title: "Holographic Model Compression",
-    description: "Can shared representations hold more model capacity while keeping inference practical?",
-    keywords: "Representation · Compression · Capacity",
+    id: "philosophy-cognitive-ai",
+    title: "Philosophy of Mind and Cognitive AI",
+    description: "Examining consciousness, intentionality, and mental representation to inform cognitive architectures in artificial intelligence.",
+    keywords: "Cognition · Mind · Representation",
   },
   {
-    id: "recurrence",
-    title: "Looped Transformers",
-    description: "Reusing layers across depth, and understanding what repeated computation costs in memory and latency.",
-    keywords: "Recurrence · Memory · Compute",
+    id: "multi-agent-systems",
+    title: "Multi-Agent Systems",
+    description: "Studying coordination, communication, and emergent dynamics among interacting autonomous agents across shared environments.",
+    keywords: "Coordination · Emergence · Agency",
   },
   {
-    id: "agi",
-    title: "Future of Inference in AGI",
-    description: "How inference should evolve for longer reasoning, persistent memory, and systems that act over time.",
-    keywords: "Reasoning · Memory · Adaptation",
-  },
-  {
-    id: "algorithms",
-    title: "Computer Science Algorithms",
-    description: "Algorithms for learning and inference, with attention to computational complexity and memory use.",
-    keywords: "Algorithms · Complexity · Efficiency",
-  },
-  {
-    id: "agi-conflicts",
-    title: "Unexplored Conflicts in AGI",
-    description: "Questions about where reasoning, memory, learning, and objectives may work against one another, and how those conflicts could be resolved.",
-    keywords: "Reasoning · Learning · Objectives",
+    id: "psychology-of-ai",
+    title: "Psychology of AI",
+    description: "Investigating behavioral patterns, reasoning biases, perception, and internal decision processes in intelligent models.",
+    keywords: "Behavior · Reasoning · Interpretability",
   },
 ] as const;
 
 export const GOALS = [
-  { title: "Evaluate at a larger scale.", text: "Test on larger models and serving systems. Report memory, latency, and task quality together." },
-  { title: "Connect compression and recurrence.", text: "Study how compressed representations and reused layers change the cost of inference." },
-  { title: "Make the results reproducible.", text: "Release evaluation code, configurations, and measured results alongside our papers." },
+  { title: "Model cognition and machine mind.", text: "Bridge philosophy of mind with cognitive AI architectures to study representation, reasoning, and machine cognition." },
+  { title: "Study multi-agent interaction.", text: "Investigate coordination, communication, and emergent dynamics among interacting autonomous agents in shared environments." },
+  { title: "Advance empirical AI psychology.", text: "Design reproducible behavioral evaluations and release open code and benchmarks to understand reasoning and decision processes in AI." },
 ] as const;
