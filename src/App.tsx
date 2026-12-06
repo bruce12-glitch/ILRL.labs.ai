@@ -266,9 +266,8 @@ export default function App() {
             <div className="about-details">
               <p className="about-description">{LAB.about}</p>
               <p className="about-interests">
-                Our interests include holographic model compression, looped
-                transformers, the future of inference in AGI, and unexplored
-                conflicts in AGI.
+                Our core focus areas are philosophy of mind and cognitive AI,
+                multi-agent systems, and psychology of AI.
               </p>
               <div className="about-links">
                 <a className="inline-link inline-link-primary" href="#research">
@@ -296,7 +295,7 @@ export default function App() {
             id="research-title"
             number="01"
             title="Research"
-            note="Current papers on inference and memory."
+            note="Selected preprints and published papers."
           />
           <div className="paper-list">
             {PAPERS.map((paper, idx) => (
