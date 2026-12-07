@@ -2,7 +2,7 @@ export const LAB = {
   name: "ILRL",
   fullName: "Inference in Loops and Recurrence Learning Labs",
   email: "inba.research.ilrl.labs@gmail.com",
-  url: "https://bruce12-glitch.github.io/ILRL-Labs/",
+  url: "https://bruce12-glitch.github.io/ILRL.labs.ai/",
   about: "We explore the intersection of artificial intelligence, cognitive science, and philosophy of mind. Our research investigates how intelligent systems think, reason, and interact across minds and agents.",
 };
 
